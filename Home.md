@@ -1,19 +1,19 @@
 .:en
 - Home
-- [/what](What?)
-- [/how](How?)
+- [What?](what)
+- [How?](how)
 
 .:cn
 - 首页
-- [/what](什么)
-- [/how](怎么)
+- [什么](what)
+- [怎么](how)
 
 .:lt
 - Pradžia
-- [/what](Kas?)
-- [/how](Kaip?)
+- [Kas?](what)
+- [Kaip?](how)
 
 .:ru
 - Заглавная
-- [/what](Что?)
-- [/how](Как?)
+- [Что?](what)
+- [Как?](how)

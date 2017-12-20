@@ -6,3 +6,4 @@ Infinity is a piece of software. How do you run it?
 > cd infinity<br>
 > docker-compose up
 
+<a href="https://raw.githubusercontent.com/wiki/infamily/infinity/assets/cf825af3762fc9caef40e3009-infinity-server.mp4"> ![](https://raw.githubusercontent.com/wiki/infamily/infinity/assets/464ecbad615117c8ce9e0d3df-infinity-server.png) </a>

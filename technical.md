@@ -1,3 +1,5 @@
+.:en
+
 Understanding software is a bit like understanding how a light bulb works:
 > _*you plug it into power grid, turn it on, and it lights up.*_
 

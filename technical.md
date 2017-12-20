@@ -8,4 +8,4 @@ Infinity is a piece of software. How do you run it?
 
 <a href="https://raw.githubusercontent.com/wiki/infamily/infinity/assets/cf825af3762fc9caef40e3009-infinity-server.mp4"> ![](https://raw.githubusercontent.com/wiki/infamily/infinity/assets/464ecbad615117c8ce9e0d3df-infinity-server.png) </a>
 
-Although, just 3 lines of commands, these are not available by default on most operating systems, and you'd have to install `git` ([how to](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)), and `docker-compose` ([how to](https://docs.docker.com/compose/install/#install-compose)) commands before that.
+Although, just 3 lines of commands, these are not available by default on most operating systems, and you'd have to install `git` ([how to](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)), and `docker-compose` ([how to](https://docs.docker.com/compose/install/#install-compose), [tip](https://dl.bintray.com/docker-compose/master/)) commands before that.

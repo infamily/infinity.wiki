@@ -1,7 +1,7 @@
 .:en
 ## How does this place work?
 
-We believe, that technologies that we use, should be made understandable to people.
+We believe, that technologies that we use, should be made understandable to people. Click [here](technical) to learn how it works at technical level.
 
 ## How do I sign up?
 If your organization is part of Infinity Family, you just log-in with your organization's e-mail.
